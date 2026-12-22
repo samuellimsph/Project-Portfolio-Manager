@@ -1,0 +1,6 @@
+{
+  "name": "Project Portfolio Manager",
+  "description": "Consolidated project portfolio management dashboard with Gantt timeline, RAID log, action items, and Google Apps Script / Google Sheets backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
